@@ -1,13 +1,15 @@
 {
   "env": {
-    "AWS_REGION": "eu-central-1",
+    "AWS_REGION": "us-east-1",
     "AWS_PROFILE": "default"
   },
   "permissions": {
     "allow": [
       "Bash(git init *)",
       "Bash(git checkout *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(terraform validate *)",
+      "Bash(terraform fmt *)"
     ]
   },
   "enabledMcpjsonServers": [
